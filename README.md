@@ -1,0 +1,2 @@
+# chatgpt_website_outdoorable
+chatgpt_website_outdoorable
